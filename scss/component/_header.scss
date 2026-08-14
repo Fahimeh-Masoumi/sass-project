@@ -1,0 +1,75 @@
+.header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: var(--body-color);
+  padding: 0.5rem 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &__menu {
+    @media screen and (max-width: 768px) {
+      position: fixed;
+      top: -100rem;
+      left: 0;
+      right: 0;
+      background: var(--container-color);
+      box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+      margin: 0 auto;
+      border-radius: 2rem;
+      padding: 2.5rem 0;
+      transition: 0.6s;
+    }
+  }
+
+  &__list {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  &__toggle {
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  &__link,
+  &__logo,
+  &__toggle {
+    color: var(--title-color);
+  }
+}
+
+.show-menu {
+  top: 4rem;
+}
+
+.scroll-header {
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+.active-link {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -0.7rem;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--title-color);
+  }
+}

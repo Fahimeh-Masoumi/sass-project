@@ -1,0 +1,135 @@
+@media screen and (min-width: 576px) {
+  .home {
+    padding-top: 8rem;
+  }
+
+  .svg__img {
+    width: 100%;
+  }
+  .home__container,
+  .about__container,
+  .support__container,
+  .services__container,
+  .app__container,
+  .contact__container {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    // justify-content: center;
+  }
+
+  .footer__container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home__img {
+    order: 1;
+  }
+
+  .about__info,
+  .support__info,
+  .app__info,
+  .contact__description {
+    text-align: right;
+  }
+
+  .contact__title {
+    text-align: right;
+  }
+  .app__info h3 {
+    margin-bottom: 1rem;
+  }
+
+  .app__buttons {
+    justify-content: right;
+  }
+
+  .about__img,
+  .app__img {
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .nav {
+    &__list {
+      display: flex;
+      flex-direction: row;
+      column-gap: 5.5rem;
+    }
+
+    &__toggle {
+      display: none;
+    }
+  }
+  .change-theme {
+    position: unset;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+  }
+
+  h3 {
+    font-size: 1.75rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+  }
+
+  .contact__container {
+    grid-template-columns: 3fr 2fr 1.25fr;
+  }
+
+  .contact__info {
+    justify-content: center;
+  }
+
+  .ontact__button {
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .container {
+    width: 95vw;
+  }
+
+  .button__header {
+    display: block;
+    padding: 0.3rem 1.5rem;
+  }
+
+  .svg__img {
+    width: 500px;
+  }
+
+  .services__container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .home__container,
+  .about__container,
+  .support__container,
+  .app__container {
+    column-gap: 6rem;
+  }
+
+  .footer {
+    &__container {
+      grid-template-columns: repeat(5, 1fr);
+    }
+
+    &__social {
+      &-link {
+        font-size: 1.5rem;
+      }
+    }
+  }
+}
