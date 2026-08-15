@@ -9,7 +9,6 @@ This project was created to practice and reinforce concepts of Sass through hand
 ## Built With
 
 - HTML5
-- CSS3
 - Sass
 - JavaScript
 
